@@ -1,0 +1,36 @@
+{
+  "name": "vinmatcher",
+  "version": "0.0.0",
+  "description": "toVinMatch: a toMatchObject-style Vitest matcher with readable errors, hints and extra syntax",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./setup": {
+      "types": "./dist/setup.d.ts",
+      "import": "./dist/setup.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest",
+    "test:run": "vitest run"
+  },
+  "peerDependencies": {
+    "vitest": ">=5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "license": "MIT"
+}
